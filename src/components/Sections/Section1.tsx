@@ -1,6 +1,11 @@
+import { useSearchParams } from 'react-router-dom';
 import { WEDDING_INVITATION } from '../../config/wedding';
 
 export default function Section1() {
+  const [searchParams] = useSearchParams();
+  const type = searchParams.get('type');
+  const date = type === 'bride' ? WEDDING_INVITATION.brideDate : WEDDING_INVITATION.groomDate;
+
   return (
     <div id="SECTION1" className="ladi-section">
       <div className="ladi-section-background"></div>
@@ -19,7 +24,7 @@ export default function Section1() {
         </div>
         <div id="HEADLINE6" className="ladi-element">
           <h3 className="ladi-headline">
-            {WEDDING_INVITATION.date.dayMonthYear}
+            {date.dayMonthYear}
             <br />
           </h3>{" "}
         </div>

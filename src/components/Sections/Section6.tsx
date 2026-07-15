@@ -1,4 +1,5 @@
 import { useSearchParams } from 'react-router-dom';
+import { WEDDING_INVITATION } from '../../config/wedding';
 
 export default function Section6() {
   const [searchParams] = useSearchParams();
@@ -50,13 +51,13 @@ export default function Section6() {
                   <div className="ladi-group">
                     <div id="HEADLINE84" className="ladi-element">
                       <h3 className="ladi-headline ladi-transition">
-                        {type === 'bride' ? '07:30' : (type === 'groom' ? '11:00' : '17:30')}
+                        {type === 'groom' ? '09:30' : '15:00'}
                         <br />
                       </h3>{" "}
                     </div>
                     <div id="HEADLINE85" className="ladi-element">
                       <h3 className="ladi-headline ladi-transition">
-                        {type === 'bride' || type === 'groom' ? 'Đón khách' : 'Chụp ảnh với photobooth'}
+                        Đón khách
                         <br />
                       </h3>{" "}
                     </div>
@@ -75,13 +76,13 @@ export default function Section6() {
                   <div className="ladi-group">
                     <div id="HEADLINE86" className="ladi-element">
                       <h3 className="ladi-headline ladi-transition">
-                        {type === 'bride' ? '08:00' : (type === 'groom' ? '11:30' : '18:00')}
+                        {type === 'groom' ? '10:30' : '15:30'}
                         <br />
                       </h3>{" "}
                     </div>
                     <div id="HEADLINE87" className="ladi-element">
                       <h3 className="ladi-headline ladi-transition">
-                        {type === 'bride' ? 'Lễ Vu Quy' : (type === 'groom' ? 'Lễ Thành Hôn' : 'Tiếp đón khách mời')}
+                        {type === 'groom' ? 'Lễ Thành Hôn' : 'Lễ Vu Quy'}
                         <br />
                       </h3>{" "}
                     </div>
@@ -100,13 +101,13 @@ export default function Section6() {
                   <div className="ladi-group">
                     <div id="HEADLINE88" className="ladi-element">
                       <h3 className="ladi-headline ladi-transition">
-                        {type === 'bride' ? '09:00' : (type === 'groom' ? '12:30' : '19:00')}
+                        {type === 'groom' ? '11:00' : '16:00'}
                         <br />
                       </h3>{" "}
                     </div>
                     <div id="HEADLINE89" className="ladi-element">
                       <h3 className="ladi-headline ladi-transition">
-                        {type === 'bride' || type === 'groom' ? 'Khai tiệc' : 'Bắt đầu lễ thành hôn'}
+                        Khai tiệc
                         <br />
                       </h3>{" "}
                     </div>
@@ -125,13 +126,13 @@ export default function Section6() {
                   <div className="ladi-group">
                     <div id="HEADLINE90" className="ladi-element">
                       <h3 className="ladi-headline ladi-transition">
-                        {type === 'bride' ? '10:00' : (type === 'groom' ? '13:30' : '19:30')}
+                        {type === 'groom' ? '12:30' : '17:30'}
                         <br />
                       </h3>{" "}
                     </div>
                     <div id="HEADLINE91" className="ladi-element">
                       <h3 className="ladi-headline ladi-transition">
-                        {type === 'bride' || type === 'groom' ? 'Cảm ơn' : 'Lễ Vu Quy'}
+                        Cảm ơn
                         <br />
                       </h3>{" "}
                     </div>
@@ -145,7 +146,7 @@ export default function Section6() {
           <div className="ladi-group">
             <div id="HEADLINE117" className="ladi-element">
               <h3 className="ladi-headline">
-                October
+                {type === 'groom' ? WEDDING_INVITATION.groomDate.calendarMonth : WEDDING_INVITATION.brideDate.calendarMonth}
                 <br />
               </h3>{" "}
             </div>
@@ -359,7 +360,14 @@ export default function Section6() {
                 <br />
               </p>{" "}
             </div>
-            <div id="IMAGE34" className="ladi-element">
+            <div 
+              id="IMAGE34" 
+              className="ladi-element"
+              style={{
+                top: '169.877px',
+                left: type === 'groom' ? '135.251px' : '91.048px'
+              }}
+            >
               <div className="ladi-image">
                 <div className="ladi-image-background"></div>
               </div>

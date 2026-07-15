@@ -1,10 +1,15 @@
+import { useSearchParams } from 'react-router-dom';
 import { WEDDING_INVITATION } from '../../config/wedding';
 import { useCountdown } from '../../hooks/useCountdown';
 
 export default function Section5() {
+  const [searchParams] = useSearchParams();
+  const type = searchParams.get('type');
+  const date = type === 'bride' ? WEDDING_INVITATION.brideDate : WEDDING_INVITATION.groomDate;
+
   const { days, hours, minutes, seconds } = useCountdown(
-    WEDDING_INVITATION.date.dayMonthYear,
-    WEDDING_INVITATION.date.time
+    date.dayMonthYear,
+    date.time
   );
 
   return (
@@ -18,13 +23,13 @@ export default function Section5() {
         </div>
         <div id="HEADLINE35" className="ladi-element">
           <h3 className="ladi-headline">
-            {WEDDING_INVITATION.date.yearFull}
+            {date.yearFull}
             <br />
           </h3>{" "}
         </div>
         <div id="HEADLINE36" className="ladi-element">
           <h3 className="ladi-headline">
-            {WEDDING_INVITATION.date.calendarMonth}
+            {date.calendarMonth}
             <br />
           </h3>{" "}
         </div>
@@ -177,7 +182,7 @@ export default function Section5() {
         </div>
         {/* July has 31 days. Positioning it at Row 5, Friday (left: 235.628px) */}
         <div className="ladi-element" style={{ top: '393.795px', left: '235.628px', width: '43px' }}>
-          <p className="ladi-headline ladi-transition" style={{ fontFamily: 'TESQSSRUdVTEFSLlRURg', fontSize: '16px', lineHeight: '1.6', color: 'rgb(78, 100, 55)', textAlign: 'center' }}>
+          <p className="ladi-headline ladi-transition" style={{ fontFamily: 'TESQSSRUdVTEFSLlRURg', fontSize: '16px', lineHeight: '1.6', color: 'rgb(180, 20, 24)', textAlign: 'center' }}>
             31
             <br />
           </p>{" "}

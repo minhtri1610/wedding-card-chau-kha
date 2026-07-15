@@ -1,6 +1,11 @@
+import { useSearchParams } from 'react-router-dom';
 import { WEDDING_INVITATION } from '../../config/wedding';
 
 export default function SectionPopup() {
+  const [searchParams] = useSearchParams();
+  const type = searchParams.get('type');
+  const date = type === 'bride' ? WEDDING_INVITATION.brideDate : WEDDING_INVITATION.groomDate;
+
   return (
     <div id="SECTION_POPUP" className="ladi-section">
       <div className="ladi-section-background">
@@ -21,11 +26,11 @@ export default function SectionPopup() {
               </div>
               <div id="HEADLINE105" className="ladi-element">
                 <h3 className="ladi-headline ladi-transition">
-                  {WEDDING_INVITATION.date.dayStr}
+                  {date.dayStr}
                   <br />
-                  {WEDDING_INVITATION.date.monthStr}
+                  {date.monthStr}
                   <br />
-                  {WEDDING_INVITATION.date.yearStr}
+                  {date.yearStr}
                   <br />
                 </h3>{" "}
               </div>

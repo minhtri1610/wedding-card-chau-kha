@@ -257,7 +257,7 @@ export default function Section8() {
               &times;
             </button>
             
-            <h3 style={{ textAlign: 'center', marginBottom: '20px', color: '#8b0000', fontFamily: 'TESQSSRUdVTEFSLlRURg' }}>MỪNG CƯỚI ĐỨC HOÀNG & THÚY VY</h3>
+            <h3 style={{ textAlign: 'center', marginBottom: '20px', color: '#8b0000', fontFamily: 'TESQSSRUdVTEFSLlRURg' }}>MỪNG CƯỚI NGỌC KHA & MỸ CHÂU</h3>
             
             <div style={{ display: 'flex', flexDirection: 'column', gap: '30px' }}>
               {/* Groom */}
