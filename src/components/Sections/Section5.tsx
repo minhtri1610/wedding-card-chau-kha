@@ -35,218 +35,267 @@ export default function Section5() {
         </div>
         <div id="HEADLINE71" className="ladi-element">
           <p className="ladi-headline ladi-transition">
-            15
+            11
             <br />
           </p>{" "}
         </div>
         <div id="HEADLINE70" className="ladi-element">
           <p className="ladi-headline ladi-transition">
-            14
+            10
             <br />
           </p>{" "}
         </div>
         <div id="HEADLINE69" className="ladi-element">
           <p className="ladi-headline ladi-transition">
-            13
+            9
             <br />
           </p>{" "}
         </div>
         <div id="HEADLINE68" className="ladi-element">
           <p className="ladi-headline ladi-transition">
-            26
+            22
             <br />
           </p>{" "}
         </div>
         <div id="HEADLINE67" className="ladi-element">
           <p className="ladi-headline ladi-transition">
-            25
+            21
             <br />
           </p>{" "}
         </div>
         <div id="HEADLINE66" className="ladi-element">
           <p className="ladi-headline ladi-transition">
-            24
+            20
             <br />
           </p>{" "}
         </div>
         <div id="HEADLINE65" className="ladi-element">
           <p className="ladi-headline ladi-transition">
-            23
+            19
             <br />
           </p>{" "}
         </div>
         <div id="HEADLINE64" className="ladi-element">
-          <p className="ladi-headline ladi-transition">22</p>{" "}
-        </div>
-        <div id="HEADLINE63" className="ladi-element">
-          <p className="ladi-headline ladi-transition">21</p>{" "}
-        </div>
-        <div id="HEADLINE62" className="ladi-element">
-          <p className="ladi-headline ladi-transition">
-            20
-            <br />
-          </p>{" "}
-        </div>
-        <div id="HEADLINE54" className="ladi-element">
-          <p className="ladi-headline ladi-transition">
-            27
-            <br />
-          </p>{" "}
-        </div>
-        <div id="HEADLINE53" className="ladi-element">
-          <p className="ladi-headline ladi-transition">
-            12
-            <br />
-          </p>{" "}
-        </div>
-        <div id="HEADLINE52" className="ladi-element">
-          <p className="ladi-headline ladi-transition">
-            11
-            <br />
-          </p>{" "}
-        </div>
-        <div id="HEADLINE51" className="ladi-element">
-          <p className="ladi-headline ladi-transition">
-            10
-            <br />
-          </p>{" "}
-        </div>
-        <div id="HEADLINE50" className="ladi-element">
-          <p className="ladi-headline ladi-transition">
-            9<br />
-          </p>{" "}
-        </div>
-        <div id="HEADLINE49" className="ladi-element">
-          <p className="ladi-headline ladi-transition">
-            8<br />
-          </p>{" "}
-        </div>
-        <div id="HEADLINE48" className="ladi-element">
-          <p className="ladi-headline ladi-transition">
-            7<br />
-          </p>{" "}
-        </div>
-        <div id="HEADLINE47" className="ladi-element">
-          <p className="ladi-headline ladi-transition">
-            6<br />
-          </p>{" "}
-        </div>
-        <div id="HEADLINE46" className="ladi-element">
-          <p className="ladi-headline ladi-transition">
-            5<br />
-          </p>{" "}
-        </div>
-        <div id="HEADLINE45" className="ladi-element">
-          <p className="ladi-headline ladi-transition">
-            4<br />
-          </p>{" "}
-        </div>
-        <div id="HEADLINE44" className="ladi-element">
-          <p className="ladi-headline ladi-transition">
-            3<br />
-          </p>{" "}
-        </div>
-        <div id="HEADLINE43" className="ladi-element">
-          <p className="ladi-headline ladi-transition">
-            2<br />
-          </p>{" "}
-        </div>
-        <div id="HEADLINE42" className="ladi-element">
-          <p className="ladi-headline ladi-transition">
-            1<br />
-          </p>{" "}
-        </div>
-        <div id="HEADLINE41" className="ladi-element">
-          <p className="ladi-headline ladi-transition">
-            &nbsp;
-            <br />
-          </p>{" "}
-        </div>
-        <div id="HEADLINE76" className="ladi-element">
-          <p className="ladi-headline ladi-transition">
-            28
-            <br />
-          </p>{" "}
-        </div>
-        <div id="HEADLINE77" className="ladi-element">
-          <p className="ladi-headline ladi-transition">
-            29
-            <br />
-          </p>{" "}
-        </div>
-        <div id="HEADLINE78" className="ladi-element">
-          <p className="ladi-headline ladi-transition">
-            30
-            <br />
-          </p>{" "}
-        </div>
-        {/* July has 31 days. Positioning it at Row 5, Friday (left: 235.628px) */}
-        <div className="ladi-element" style={{ top: '393.795px', left: '235.628px', width: '43px' }}>
-          <p className="ladi-headline ladi-transition" style={{ fontFamily: 'TESQSSRUdVTEFSLlRURg', fontSize: '16px', lineHeight: '1.6', color: 'rgb(180, 20, 24)', textAlign: 'center' }}>
-            31
-            <br />
-          </p>{" "}
-        </div>
-        <div id="HEADLINE72" className="ladi-element">
-          <p className="ladi-headline ladi-transition">
-            <b>16</b>
-            <br />
-          </p>{" "}
-        </div>
-        <div id="HEADLINE73" className="ladi-element">
-          <p className="ladi-headline ladi-transition">
-            17
-            <br />
-          </p>{" "}
-        </div>
-        <div id="HEADLINE74" className="ladi-element">
           <p className="ladi-headline ladi-transition">
             18
             <br />
           </p>{" "}
         </div>
+        <div id="HEADLINE63" className="ladi-element">
+          <p className="ladi-headline ladi-transition">
+            17
+            <br />
+          </p>{" "}
+        </div>
+        <div id="HEADLINE62" className="ladi-element">
+          <p className="ladi-headline ladi-transition">
+            16
+            <br />
+          </p>{" "}
+        </div>
+        <div id="HEADLINE54" className="ladi-element">
+          <p className="ladi-headline ladi-transition">
+            23
+            <br />
+          </p>{" "}
+        </div>
+        <div id="HEADLINE53" className="ladi-element">
+          <p className="ladi-headline ladi-transition">
+            8
+            <br />
+          </p>{" "}
+        </div>
+        <div id="HEADLINE52" className="ladi-element">
+          <p className="ladi-headline ladi-transition">
+            7
+            <br />
+          </p>{" "}
+        </div>
+        <div id="HEADLINE51" className="ladi-element">
+          <p className="ladi-headline ladi-transition">
+            6
+            <br />
+          </p>{" "}
+        </div>
+        <div id="HEADLINE50" className="ladi-element">
+          <p className="ladi-headline ladi-transition">
+            5
+            <br />
+          </p>{" "}
+        </div>
+        <div id="HEADLINE49" className="ladi-element">
+          <p className="ladi-headline ladi-transition">
+            4
+            <br />
+          </p>{" "}
+        </div>
+        <div id="HEADLINE48" className="ladi-element">
+          <p className="ladi-headline ladi-transition">
+            3
+            <br />
+          </p>{" "}
+        </div>
+        <div id="HEADLINE47" className="ladi-element">
+          <p className="ladi-headline ladi-transition">
+            <b>2</b>
+            <br />
+          </p>{" "}
+        </div>
+        <div id="HEADLINE46" className="ladi-element">
+          <p className="ladi-headline ladi-transition">
+            1
+            <br />
+          </p>{" "}
+        </div>
+        <div id="HEADLINE45" className="ladi-element">
+          <p className="ladi-headline ladi-transition">
+            31
+            <br />
+          </p>{" "}
+        </div>
+        <div id="HEADLINE44" className="ladi-element">
+          <p className="ladi-headline ladi-transition">
+            30
+            <br />
+          </p>{" "}
+        </div>
+        <div id="HEADLINE43" className="ladi-element">
+          <p className="ladi-headline ladi-transition">
+            29
+            <br />
+          </p>{" "}
+        </div>
+        <div id="HEADLINE42" className="ladi-element">
+          <p className="ladi-headline ladi-transition">
+            28
+            <br />
+          </p>{" "}
+        </div>
+        <div id="HEADLINE41" className="ladi-element">
+          <p className="ladi-headline ladi-transition">
+            27
+            <br />
+          </p>{" "}
+        </div>
+        <div id="HEADLINE76" className="ladi-element">
+          <p className="ladi-headline ladi-transition">
+            24
+            <br />
+          </p>{" "}
+        </div>
+        <div id="HEADLINE77" className="ladi-element">
+          <p className="ladi-headline ladi-transition">
+            25
+            <br />
+          </p>{" "}
+        </div>
+        <div id="HEADLINE78" className="ladi-element">
+          <p className="ladi-headline ladi-transition">
+            26
+            <br />
+          </p>{" "}
+        </div>
+
+        <div className="ladi-element" style={{ top: '268.576px', left: '63.4147px', width: '24px' }}>
+          <p className="ladi-headline ladi-transition" style={{ fontFamily: 'TESQSSRUdVTEFSLlRURg', fontSize: '16px', lineHeight: '1.6', color: 'rgb(180, 20, 24)', textAlign: 'right' }}>
+            26
+            <br />
+          </p>{" "}
+        </div>
+        <div className="ladi-element" style={{ top: '393.795px', left: '245.239px', width: '24px' }}>
+          <p className="ladi-headline ladi-transition" style={{ fontFamily: 'TESQSSRUdVTEFSLlRURg', fontSize: '16px', lineHeight: '1.6', color: 'rgb(180, 20, 24)', textAlign: 'right' }}>
+            27
+            <br />
+          </p>{" "}
+        </div>
+        <div className="ladi-element" style={{ top: '393.795px', left: '290.696px', width: '24px' }}>
+          <p className="ladi-headline ladi-transition" style={{ fontFamily: 'TESQSSRUdVTEFSLlRURg', fontSize: '16px', lineHeight: '1.6', color: 'rgb(180, 20, 24)', textAlign: 'right' }}>
+            28
+            <br />
+          </p>{" "}
+        </div>
+        <div className="ladi-element" style={{ top: '393.795px', left: '336.151px', width: '24px' }}>
+          <p className="ladi-headline ladi-transition" style={{ fontFamily: 'TESQSSRUdVTEFSLlRURg', fontSize: '16px', lineHeight: '1.6', color: 'rgb(180, 20, 24)', textAlign: 'right' }}>
+            29
+            <br />
+          </p>{" "}
+        </div>
+        <div className="ladi-element" style={{ top: '426.747px', left: '63.4147px', width: '24px' }}>
+          <p className="ladi-headline ladi-transition" style={{ fontFamily: 'TESQSSRUdVTEFSLlRURg', fontSize: '16px', lineHeight: '1.6', color: 'rgb(180, 20, 24)', textAlign: 'right' }}>
+            30
+            <br />
+          </p>{" "}
+        </div>
+        <div className="ladi-element" style={{ top: '426.747px', left: '108.871px', width: '24px' }}>
+          <p className="ladi-headline ladi-transition" style={{ fontFamily: 'TESQSSRUdVTEFSLlRURg', fontSize: '16px', lineHeight: '1.6', color: 'rgb(180, 20, 24)', textAlign: 'right' }}>
+            31
+            <br />
+          </p>{" "}
+        </div>
+
+        <div id="HEADLINE72" className="ladi-element">
+          <p className="ladi-headline ladi-transition">
+            12
+            <br />
+          </p>{" "}
+        </div>
+        <div id="HEADLINE73" className="ladi-element">
+          <p className="ladi-headline ladi-transition">
+            13
+            <br />
+          </p>{" "}
+        </div>
+        <div id="HEADLINE74" className="ladi-element">
+          <p className="ladi-headline ladi-transition">
+            14
+            <br />
+          </p>{" "}
+        </div>
         <div id="HEADLINE75" className="ladi-element">
           <p className="ladi-headline ladi-transition">
-            19
+            15
             <br />
           </p>{" "}
         </div>
         <div id="HEADLINE55" className="ladi-element">
           <p className="ladi-headline ladi-transition">
-            mon
+            sun
             <br />
           </p>{" "}
         </div>
         <div id="HEADLINE56" className="ladi-element">
           <p className="ladi-headline ladi-transition">
-            tue
+            mon
             <br />
           </p>{" "}
         </div>
         <div id="HEADLINE57" className="ladi-element">
-          <p className="ladi-headline ladi-transition">wed</p>{" "}
+          <p className="ladi-headline ladi-transition">
+            tue
+            <br />
+          </p>{" "}
         </div>
         <div id="HEADLINE58" className="ladi-element">
           <p className="ladi-headline ladi-transition">
-            thu
+            wed
             <br />
           </p>{" "}
         </div>
         <div id="HEADLINE59" className="ladi-element">
           <p className="ladi-headline ladi-transition">
-            fri
+            thu
             <br />
           </p>{" "}
         </div>
         <div id="HEADLINE60" className="ladi-element">
           <p className="ladi-headline ladi-transition">
-            sat
+            fri
             <br />
           </p>{" "}
         </div>
         <div id="HEADLINE61" className="ladi-element">
           <p className="ladi-headline ladi-transition">
-            sun
+            sat
             <br />
           </p>{" "}
         </div>
@@ -308,7 +357,7 @@ export default function Section5() {
             </div>
           </div>
         </div>
-        <div id="IMAGE25" className="ladi-element" style={{ top: '320.188px', left: '191.783px' }}>
+        <div id="IMAGE25" className="ladi-element" style={{ top: '289.707px', left: '55.4147px' }}>
           <div className="ladi-image">
             <div className="ladi-image-background"></div>
           </div>

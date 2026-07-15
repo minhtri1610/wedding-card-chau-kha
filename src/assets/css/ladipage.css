@@ -3367,12 +3367,12 @@ a,
         }
 
         #SECTION5 {
-            height: 630.3px;
+            height: 670.3px;
         }
 
         #IMAGE18 {
             width: 420.721px;
-            height: 640.441px;
+            height: 680.441px;
             top: -6.14148px;
             left: -1.47px;
         }
@@ -3680,7 +3680,7 @@ a,
             font-size: 16px;
             line-height: 1.6;
             color: rgb(180, 20, 24);
-            text-align: center;
+            text-align: right;
         }
 
         #HEADLINE74 {
@@ -3936,7 +3936,7 @@ a,
         }
 
         #HEADLINE79 {
-            top: 435px;
+            top: 475px;
             left: 12.5px;
         }
 
@@ -3955,7 +3955,7 @@ a,
         }
 
         #GROUP25 {
-            top: 511.35px;
+            top: 551.35px;
             left: 70.935px;
         }
 
@@ -4033,7 +4033,7 @@ a,
         #IMAGE35>.ladi-image,
         #IMAGE36>.ladi-image,
         #IMAGE34>.ladi-image {
-            filter: saturate(56%) hue-rotate(80deg);
+            filter: invert(15%) sepia(85%) saturate(4649%) hue-rotate(348deg) brightness(83%) contrast(98%);
         }
 
         #IMAGE25.ladi-animation>.ladi-image,
