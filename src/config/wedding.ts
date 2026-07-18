@@ -1,4 +1,4 @@
-import bgMusicUrl from '../assets/mp3/leduong.mp3';
+import bgMusicUrl from '../assets/mp3/ido.mp3';
 
 export const WEDDING_INVITATION = {
   music: {
