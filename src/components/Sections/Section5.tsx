@@ -137,13 +137,13 @@ export default function Section5() {
         </div>
         <div id="HEADLINE47" className="ladi-element">
           <p className="ladi-headline ladi-transition">
-            <b>2</b>
+            {type === 'bride' ? '2' : <b>2</b>}
             <br />
           </p>{" "}
         </div>
         <div id="HEADLINE46" className="ladi-element">
           <p className="ladi-headline ladi-transition">
-            1
+            {type === 'bride' ? <b>1</b> : '1'}
             <br />
           </p>{" "}
         </div>
@@ -357,7 +357,7 @@ export default function Section5() {
             </div>
           </div>
         </div>
-        <div id="IMAGE25" className="ladi-element" style={{ top: '289.707px', left: '55.4147px' }}>
+        <div id="IMAGE25" className="ladi-element" style={{ top: type === 'bride' ? '264.576px' : '295.057px', left: type === 'bride' ? '327.672px' : '54.9347px' }}>
           <div className="ladi-image">
             <div className="ladi-image-background"></div>
           </div>

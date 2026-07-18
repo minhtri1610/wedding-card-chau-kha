@@ -2837,7 +2837,7 @@ a,
 
         #BOX6>.ladi-box {
             background-image: url("../img/cd01.jpg");
-            background-size: 150%;
+            background-size: 110%;
             background-origin: content-box;
             background-position: 37% 10%;
             background-repeat: repeat;
@@ -4814,13 +4814,13 @@ a,
         }
 
         #GALLERY1 .ladi-gallery .ladi-gallery-view-item[data-index="2"] {
-            background-image: url("../img/vc03.jpg");
-            background-size: 160%;
+            background-image: url("../img/vc05.JPG");
+            background-size: 100%;
             background-position: 50% 20%;
         }
 
         #GALLERY1 .ladi-gallery .ladi-gallery-control-item[data-index="2"] {
-            background-image: url("../img/vc03.jpg");
+            background-image: url("../img/vc05.JPG");
         }
 
         #GALLERY1 .ladi-gallery .ladi-gallery-view-item[data-index="3"] {
