@@ -32,7 +32,7 @@ export default function Section8() {
     }
   };
 
-  const groomQR = `https://img.vietqr.io/image/${WEDDING_INVITATION.groom.bank.name.toLowerCase()}-${WEDDING_INVITATION.groom.bank.number}-compact.jpg?addInfo=Mung%20Cuoi%20Hoang%20Vy&accountName=${encodeURIComponent(WEDDING_INVITATION.groom.bank.accountName)}`;
+  // const groomQR = `https://img.vietqr.io/image/${WEDDING_INVITATION.groom.bank.name.toLowerCase()}-${WEDDING_INVITATION.groom.bank.number}-compact.jpg?addInfo=Mung%20Cuoi%20Hoang%20Vy&accountName=${encodeURIComponent(WEDDING_INVITATION.groom.bank.accountName)}`;
   const brideQR = `https://img.vietqr.io/image/${WEDDING_INVITATION.bride.bank.name.toLowerCase()}-${WEDDING_INVITATION.bride.bank.number}-compact.jpg?accountName=${encodeURIComponent(WEDDING_INVITATION.bride.bank.accountName)}`;
   return (
     <div id="SECTION8" className="ladi-section">
