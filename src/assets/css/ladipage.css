@@ -2262,6 +2262,10 @@ a,
             background-attachment: scroll;
         }
 
+        #BOX1.type-groom>.ladi-box {
+            background-image: url(../img/vc00.jpg);
+        }
+
         #BOX1>.ladi-box:hover,
         #BOX3>.ladi-box:hover,
         #BOX8>.ladi-box:hover,
@@ -4794,13 +4798,13 @@ a,
         }
 
         #GALLERY1 .ladi-gallery .ladi-gallery-view-item[data-index="0"] {
-            background-image: url("../img/05.jpg");
+            background-image: url("../img/vc00.jpg");
             background-size: 110%;
             background-position: 50% 2%;
         }
 
         #GALLERY1 .ladi-gallery .ladi-gallery-control-item[data-index="0"] {
-            background-image:url("../img/05.jpg");
+            background-image:url("../img/vc00.jpg");
         }
 
         #GALLERY1 .ladi-gallery .ladi-gallery-view-item[data-index="1"] {
@@ -4848,6 +4852,24 @@ a,
 
         #GALLERY1 .ladi-gallery .ladi-gallery-control-item[data-index="5"] {
             background-image: url("../img/vc06.jpg");
+        }
+
+        #GALLERY1 .ladi-gallery .ladi-gallery-view-item[data-index="6"] {
+            background-image: url("../img/vc07.jpg");
+            background-size: contain;
+        }
+
+        #GALLERY1 .ladi-gallery .ladi-gallery-control-item[data-index="6"] {
+            background-image: url("../img/vc07.jpg");
+        }
+
+        #GALLERY1 .ladi-gallery .ladi-gallery-view-item[data-index="7"] {
+            background-image: url("../img/vc08.jpg");
+            background-size: contain;
+        }
+
+        #GALLERY1 .ladi-gallery .ladi-gallery-control-item[data-index="7"] {
+            background-image: url("../img/vc08.jpg");
         }
 /* 
         #GALLERY1 .ladi-gallery .ladi-gallery-view-item[data-index="5"] {

@@ -26,9 +26,9 @@ export const WEDDING_INVITATION = {
     address: 'Trinh Long Khánh - An Lương - Gia Lai',
     time: '15 giờ 30',
     bank: {
-      name: 'Techcombank',
-      number: '9347913297',
-      numberQR: '9347913297',
+      name: 'NamAbank',
+      number: '0383837341',
+      numberQR: '0383837341',
       accountName: 'TRAN THI MY CHAU',
     }
   },

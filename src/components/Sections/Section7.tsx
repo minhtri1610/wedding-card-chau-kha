@@ -2,7 +2,7 @@ import { useState } from 'react';
 
 export default function Section7() {
   const [activeIndex, setActiveIndex] = useState(0);
-  const totalItems = 7;
+  const totalItems = 8;
 
   const handlePrev = () => {
     setActiveIndex((prev) => (prev === 0 ? totalItems - 1 : prev - 1));

@@ -10,7 +10,7 @@ export default function Section1() {
     <div id="SECTION1" className="ladi-section">
       <div className="ladi-section-background"></div>
       <div className="ladi-container">
-        <div id="BOX1" className="ladi-element">
+        <div id="BOX1" className={`ladi-element ${type === 'groom' ? 'type-groom' : ''}`}>
           <div className="ladi-box ladi-transition"></div>
         </div>
         <div id="BOX3" className="ladi-element">
